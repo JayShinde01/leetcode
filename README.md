@@ -41,3 +41,4 @@ Automatically synchronized LeetCode solutions
 | 283 | Move Zeroes | Java | [Solution](./0283-move-zeroes/MoveZeroes.java) |
 | 1748 | Sum of Unique Elements | Java | [Solution](./1748-sum-of-unique-elements/SumOfUniqueElements.java) |
 | 88 | Merge Sorted Array | Java | [Solution](./0088-merge-sorted-array/MergeSortedArray.java) |
+| 268 | Missing Number | Java | [Solution](./0268-missing-number/MissingNumber.java) |

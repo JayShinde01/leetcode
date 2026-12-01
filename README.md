@@ -43,3 +43,4 @@ Automatically synchronized LeetCode solutions
 | 88 | Merge Sorted Array | Java | [Solution](./0088-merge-sorted-array/MergeSortedArray.java) |
 | 268 | Missing Number | Java | [Solution](./0268-missing-number/MissingNumber.java) |
 | 1539 | Kth Missing Positive Number | Java | [Solution](./1539-kth-missing-positive-number/KthMissingPositiveNumber.java) |
+| 3731 | Find Missing Elements | Java | [Solution](./3731-find-missing-elements/FindMissingElements.java) |

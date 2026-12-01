@@ -42,3 +42,4 @@ Automatically synchronized LeetCode solutions
 | 1748 | Sum of Unique Elements | Java | [Solution](./1748-sum-of-unique-elements/SumOfUniqueElements.java) |
 | 88 | Merge Sorted Array | Java | [Solution](./0088-merge-sorted-array/MergeSortedArray.java) |
 | 268 | Missing Number | Java | [Solution](./0268-missing-number/MissingNumber.java) |
+| 1539 | Kth Missing Positive Number | Java | [Solution](./1539-kth-missing-positive-number/KthMissingPositiveNumber.java) |

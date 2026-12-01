@@ -38,3 +38,4 @@ Automatically synchronized LeetCode solutions
 | 2553 | Separate the Digits in an Array | Java | [Solution](./2553-separate-the-digits-in-an-array/SeparateTheDigitsInAnArray.java) |
 | 2784 | Check if Array is Good | Java | [Solution](./2784-check-if-array-is-good/CheckIfArrayIsGood.java) |
 | 189 | Rotate Array | Java | [Solution](./0189-rotate-array/RotateArray.java) |
+| 283 | Move Zeroes | Java | [Solution](./0283-move-zeroes/MoveZeroes.java) |

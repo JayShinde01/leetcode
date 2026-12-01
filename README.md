@@ -44,3 +44,4 @@ Automatically synchronized LeetCode solutions
 | 268 | Missing Number | Java | [Solution](./0268-missing-number/MissingNumber.java) |
 | 1539 | Kth Missing Positive Number | Java | [Solution](./1539-kth-missing-positive-number/KthMissingPositiveNumber.java) |
 | 3731 | Find Missing Elements | Java | [Solution](./3731-find-missing-elements/FindMissingElements.java) |
+| 645 | Set Mismatch | Java | [Solution](./0645-set-mismatch/SetMismatch.java) |

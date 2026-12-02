@@ -50,3 +50,4 @@ Automatically synchronized LeetCode solutions
 | 560 | Subarray Sum Equals K | Java | [Solution](./0560-subarray-sum-equals-k/SubarraySumEqualsK.java) |
 | 485 | Max Consecutive Ones | Java | [Solution](./0485-max-consecutive-ones/MaxConsecutiveOnes.java) |
 | 75 | Sort Colors | Java | [Solution](./0075-sort-colors/SortColors.java) |
+| 169 | Majority Element | Java | [Solution](./0169-majority-element/MajorityElement.java) |

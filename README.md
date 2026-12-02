@@ -51,3 +51,4 @@ Automatically synchronized LeetCode solutions
 | 485 | Max Consecutive Ones | Java | [Solution](./0485-max-consecutive-ones/MaxConsecutiveOnes.java) |
 | 75 | Sort Colors | Java | [Solution](./0075-sort-colors/SortColors.java) |
 | 169 | Majority Element | Java | [Solution](./0169-majority-element/MajorityElement.java) |
+| 229 | Majority Element II | Java | [Solution](./0229-majority-element-ii/MajorityElementIi.java) |

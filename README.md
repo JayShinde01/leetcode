@@ -52,3 +52,4 @@ Automatically synchronized LeetCode solutions
 | 75 | Sort Colors | Java | [Solution](./0075-sort-colors/SortColors.java) |
 | 169 | Majority Element | Java | [Solution](./0169-majority-element/MajorityElement.java) |
 | 229 | Majority Element II | Java | [Solution](./0229-majority-element-ii/MajorityElementIi.java) |
+| 2149 | Rearrange Array Elements by Sign | Java | [Solution](./2149-rearrange-array-elements-by-sign/RearrangeArrayElementsBySign.java) |

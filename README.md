@@ -46,3 +46,4 @@ Automatically synchronized LeetCode solutions
 | 3731 | Find Missing Elements | Java | [Solution](./3731-find-missing-elements/FindMissingElements.java) |
 | 645 | Set Mismatch | Java | [Solution](./0645-set-mismatch/SetMismatch.java) |
 | 152 | Maximum Product Subarray | Java | [Solution](./0152-maximum-product-subarray/MaximumProductSubarray.java) |
+| 53 | Maximum Subarray | Java | [Solution](./0053-maximum-subarray/MaximumSubarray.java) |

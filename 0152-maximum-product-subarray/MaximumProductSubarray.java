@@ -5,7 +5,7 @@ class Solution {
         for(int i : nums){
             curr += i;
             max = Math.max(curr,max);
-            if(curr < 0)curr =0;
+            if(curr < 0)curr = 0;
         }
         return max;
     }

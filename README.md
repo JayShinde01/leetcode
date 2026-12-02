@@ -48,3 +48,4 @@ Automatically synchronized LeetCode solutions
 | 152 | Maximum Product Subarray | Java | [Solution](./0152-maximum-product-subarray/MaximumProductSubarray.java) |
 | 53 | Maximum Subarray | Java | [Solution](./0053-maximum-subarray/MaximumSubarray.java) |
 | 560 | Subarray Sum Equals K | Java | [Solution](./0560-subarray-sum-equals-k/SubarraySumEqualsK.java) |
+| 485 | Max Consecutive Ones | Java | [Solution](./0485-max-consecutive-ones/MaxConsecutiveOnes.java) |
